@@ -6,6 +6,7 @@ Docker Compose setup for Zabbix 7 + MySQL 8.
 
 ```bash
 docker compose up -d
+```
 
 ## Services
 
@@ -13,3 +14,7 @@ docker compose up -d
 - zabbix-server
 - zabbix-web
 - zabbix-agent
+
+## Autor
+
+Stever
